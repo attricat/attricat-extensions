@@ -122,6 +122,11 @@
           "version": "0.3.3",
           "host_api": ">=1.2.0, <2.0.0",
           "sha256": "cafd95e33d540e35cf72dbdd245e7da4b35ae4a7d0b6326ffaedd11284fd68e6"
+        },
+        {
+          "version": "0.3.4",
+          "host_api": ">=1.2.0, <2.0.0",
+          "sha256": "48331408438f43e9d939031b795f8298942dfd9018f6b05dc1319e18cd83ab4a"
         }
       ]
     }
