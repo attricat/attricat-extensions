@@ -40,6 +40,11 @@
           "version": "1.1.0",
           "host_api": "^1.1",
           "sha256": "b0b25778c6c3e89fbe47edee9b70eb678890a5ca38e927a30aaae431e6832a51"
+        },
+        {
+          "version": "1.2.0",
+          "host_api": "^1.1",
+          "sha256": "91c07e354d7b22b3bce181af64a0425eedba77cf7af8064da1ed15ff4e238c30"
         }
       ]
     },
