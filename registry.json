@@ -194,6 +194,11 @@
           "version": "0.3.0",
           "host_api": ">=1.4.0, <2.0.0",
           "sha256": "c5a2ac986afb01dcc2fe7ab598cc0f8f2b244ddd658f757ad59796b448d477da"
+        },
+        {
+          "version": "0.4.0",
+          "host_api": ">=1.5.0, <2.0.0",
+          "sha256": "a2cbf6a970fb3b5e4eb74976a49a8222f06ac08452df9d14c05d237f49f41b57"
         }
       ]
     }
