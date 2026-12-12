@@ -172,6 +172,20 @@
           "sha256": "d473a7e7821a0ade87dd0c14dbea221ae0ea25f759854b4db711d0324e3ebf34"
         }
       ]
+    },
+    {
+      "id": "attricat-documents",
+      "name": "Documents",
+      "description": "PDF documents from records: datasheets, summaries and lists generated from templates, one per record, as a ZIP archive or as one combined PDF.",
+      "icon": "assets/icon-48.svg",
+      "repository": "attricat/attricat-extension-documents",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "host_api": ">=1.4.0, <2.0.0",
+          "sha256": "51654b3288c133b46791edd3a99f62c2c84775bbaa564672feace8ab68bba928"
+        }
+      ]
     }
   ]
 }
