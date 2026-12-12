@@ -158,6 +158,20 @@
           "sha256": "c14073d2d6fa0564bdd4cdb9662733f15788a0a83c23933eef9c385f1dd5a498"
         }
       ]
+    },
+    {
+      "id": "attricat-nip-lookup",
+      "name": "Company Lookup",
+      "description": "Fills a company's name and address from its NIP, using the Polish VAT taxpayer register, or from an EU VAT number, using VIES.",
+      "icon": "assets/icon-48.svg",
+      "repository": "attricat/attricat-extension-nip-lookup",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "host_api": ">=1.2.0, <2.0.0",
+          "sha256": "d473a7e7821a0ade87dd0c14dbea221ae0ea25f759854b4db711d0324e3ebf34"
+        }
+      ]
     }
   ]
 }
