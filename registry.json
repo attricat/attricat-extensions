@@ -144,6 +144,20 @@
           "sha256": "48331408438f43e9d939031b795f8298942dfd9018f6b05dc1319e18cd83ab4a"
         }
       ]
+    },
+    {
+      "id": "attricat-formulas",
+      "name": "Formulas",
+      "description": "Computed fields: write a formula in a blueprint and the field keeps itself up to date.",
+      "icon": "assets/icon-48.svg",
+      "repository": "attricat/attricat-extension-formulas",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "host_api": ">=1.3.0, <2.0.0",
+          "sha256": "c14073d2d6fa0564bdd4cdb9662733f15788a0a83c23933eef9c385f1dd5a498"
+        }
+      ]
     }
   ]
 }
