@@ -212,5 +212,297 @@
         }
       ]
     }
+  ],
+  "solution_packs": [
+    {
+      "id": "attricat.car-dealership",
+      "name": "Car Dealership",
+      "description": "Vehicle stock, model and brand reference data, market pricing and reviewed web listings for a multi-brand car dealer.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "cars",
+      "sample_data": false,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "car-dealership-v0.1.0",
+          "asset": "attricat.car-dealership-0.1.0.tar.zst",
+          "sha256": "b663923fcac05016db761cf02a271cff8f5d4c05ebbdc0a619154f2b7dd8ee90",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.cutting-demo",
+      "name": "Warsztat cięcia (demo)",
+      "description": "Fikcyjny warsztat tnący kształtowniki na pile i blachy na gilotynie, laserze i plazmie: zamówienia klientów, magazyn z przyjęciami i pozostałościami, maszyny i zlecenia produkcyjne do rozwijania i testowania planera cięcia.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "cut",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.3.0",
+          "tag": "cutting-demo-v0.3.0",
+          "asset": "attricat.cutting-demo-0.3.0.tar.zst",
+          "sha256": "526e955f0910833b3c630bf9bd172596ab3e6946878e86b390978f37cd968d44",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.dam",
+      "name": "Digital Asset Management",
+      "description": "Native media registration, controlled asset and license review, recorded rights and bounded re-review.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "dam",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "dam-v0.1.0",
+          "asset": "attricat.dam-0.1.0.tar.zst",
+          "sha256": "058d5c893c7ae08675c66e3ddc0001ea5e04947938104798d082b5eccc564238",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.engineering-document-control",
+      "name": "Engineering Document Control",
+      "description": "Documents, controlled business revisions, change requests, review records and transmittals of exact released revisions.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "documents",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "engineering-document-control-v0.1.0",
+          "asset": "attricat.engineering-document-control-0.1.0.tar.zst",
+          "sha256": "ca877ca7357d093de385c70e73e6916e46ed9eaac626b2a3d8ca127062a6c715",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.inventory",
+      "name": "Inventory",
+      "description": "Stock levels per product or material, kept by goods receipts (PZ), goods issues (WZ), internal receipts (PW), internal issues (RW) and their corrections (PZk, WZk), each with several lines posted at once, and production orders that reserve materials on approval, with unit conversions.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "inv",
+      "sample_data": false,
+      "versions": [
+        {
+          "version": "0.8.0",
+          "tag": "inventory-v0.8.0",
+          "asset": "attricat.inventory-0.8.0.tar.zst",
+          "sha256": "a288e6da6864a1171c939ead1b035d7b3f468f827c3de926854a558fe968f81e",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.27.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.materials-sustainability",
+      "name": "Materials and Sustainability",
+      "description": "Structured material composition and dated environmental evidence review without unsupported footprint claims.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "sustainability",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "materials-sustainability-v0.1.0",
+          "asset": "attricat.materials-sustainability-0.1.0.tar.zst",
+          "sha256": "22b00bc3733cc3a33f2a711ff6b0e509b033b78401ef06a691d09b8ec798f4ac",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": [
+            {
+              "id": "attricat.plm",
+              "version": ">=0.1.0, <0.2.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attricat.mro",
+      "name": "Maintenance and Asset Management",
+      "description": "Physical asset hierarchies, assigned maintenance work, inspections and operational spare-part usage.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "mro",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "mro-v0.1.0",
+          "asset": "attricat.mro-0.1.0.tar.zst",
+          "sha256": "65e961b67fe0cd26f22a6c9228cb26ae9959f99ccf36edd56a2837cba968a0a8",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.museum-collections",
+      "name": "Museum and Collections",
+      "description": "Collection objects, accessions, attributions, provenance, locations, movements, exhibitions, loans and condition reports.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "collections",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "museum-collections-v0.1.0",
+          "asset": "attricat.museum-collections-0.1.0.tar.zst",
+          "sha256": "a6ca746e709ab369e2de4cb10ade71177ddc4beef671af19b55b9a0c1b64949f",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.parts-compatibility",
+      "name": "Parts and Compatibility",
+      "description": "Technical part specifications, scoped fitment and directional reviewed replacement assertions.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "parts",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "parts-compatibility-v0.1.0",
+          "asset": "attricat.parts-compatibility-0.1.0.tar.zst",
+          "sha256": "77deeea5a7116aa07cdfb71d570b146df4c136d14e2ffc579f1dc754e71c99af",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.pim",
+      "name": "Product Information Management",
+      "description": "Localized product enrichment, channel readiness and versioned validated export.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "pim",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "pim-v0.1.0",
+          "asset": "attricat.pim-0.1.0.tar.zst",
+          "sha256": "48035f6c84e7fae67862dfcf1342691105783fcbae9e1cc7e41e290f2ea550ce",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": [
+            {
+              "id": "attricat.plm",
+              "version": ">=0.1.0, <0.2.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attricat.plm",
+      "name": "Product Lifecycle Management",
+      "description": "Controlled product revisions and structured bills of materials with shared product, material and supplier masters.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "plm",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "plm-v0.1.0",
+          "asset": "attricat.plm-0.1.0.tar.zst",
+          "sha256": "f25362c1b6e4f29267ee5fc6d534d54ec5364d3c6ddf4b33a5242572f540662e",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.quality-management",
+      "name": "Quality Management",
+      "description": "Bounded numeric specifications, recorded inspections, nonconformances and permissioned corrective-action closure.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "quality",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "quality-management-v0.1.0",
+          "asset": "attricat.quality-management-0.1.0.tar.zst",
+          "sha256": "d20cbd9be712478f2d20279ce80c7b7695992fc226a24ed1aa7139fc9f57037e",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": [
+            {
+              "id": "attricat.plm",
+              "version": ">=0.1.0, <0.2.0"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "attricat.software-service-catalog",
+      "name": "Software and Service Catalog",
+      "description": "Applications, services and APIs with owning teams, links, license review and typed directional dependencies.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "catalog",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "software-service-catalog-v0.1.0",
+          "asset": "attricat.software-service-catalog-0.1.0.tar.zst",
+          "sha256": "27b310954ec8b1b9be3963fc640839dcf30d066d1aee036b9d46d12a6990e7b1",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": []
+        }
+      ]
+    },
+    {
+      "id": "attricat.supplier-compliance",
+      "name": "Supplier and Compliance",
+      "description": "Scoped supplier qualification with dated evidence, controlled assessments and explicit shared-master reuse.",
+      "repository": "attricat/solution-packs",
+      "default_prefix": "compliance",
+      "sample_data": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "tag": "supplier-compliance-v0.1.0",
+          "asset": "attricat.supplier-compliance-0.1.0.tar.zst",
+          "sha256": "e4457ab8d2563e8ca3a8a2fc3b84f89c9acb90c0a1da156eaa443a55d4f62931",
+          "host_api": ">=1.0.0, <2.0.0",
+          "attricat": ">=1.0.0, <2.0.0",
+          "prerequisites": [
+            {
+              "id": "attricat.plm",
+              "version": ">=0.1.0, <0.2.0"
+            },
+            {
+              "id": "attricat.parts-compatibility",
+              "version": ">=0.1.0, <0.2.0"
+            }
+          ]
+        }
+      ]
+    }
   ]
 }
