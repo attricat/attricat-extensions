@@ -50,6 +50,11 @@
           "version": "1.3.0",
           "host_api": "^1.1",
           "sha256": "551c6baa7fb9c95bed43953ef1c58f70c9bc08ab7ed343c9fc987881c8d20456"
+        },
+        {
+          "version": "2.0.0",
+          "host_api": "^1.9",
+          "sha256": "4325693b60b2b9a780438547dd708685809c4ab2985826f8be3ad2b4173b0da5"
         }
       ]
     },
